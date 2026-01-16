@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Garage</title>
+    <link rel="stylesheet" href="./hackathon.css">
+</head>
+<body>
+    <div class="header">
+        <a href=""><b>Trang chủ</b></a>
+        <a href="#dichvu"><b>Dịch vụ</b></a>
+        <a href="#gia"><b>Bảng giá</b></a>
+        <a href="#lienhe"><b>Liên hệ</b></a>
+    </div>
+    <div class="banner">
+        <h1>Garage Ô Tô Chuyên Nghiệp Chăm Sóc Xe Tận Tâm</h1>
+        <p class="sub_tittle">Dịch vụ sửa chữa, bảo dưỡng xe hơi với đội ngũ kỹ thuật viên giàu kinh nghiệm</p>
+        <button class="button_1"><a href="#dichvu">Xem dịch vụ</a></button>
+        <button class="button_2"><a href="#lienhe">Đặt lịch ngay</a></button>
+    </div>
+    <div class="introduce">
+        <h2 class="intro_head">🚗 Giới thiệu</h2>
+        <p class="intro_tittle"><b>⏰ Giờ làm việc:</b> 7:00 - 10:00 (Thứ 2 - Chủ nhật)</p>
+        <p class="intro_tittle"><b>📍 Địa điểm:</b> 456 Đường Lê Văn Việt, Quận 9, TP.HCM</p>
+        <p class="content_1">AutoCare Garage là trung tâm sửa chữa và bảo dưỡng ô tô uy tín với hơn 15 năm kinh nghiệm. Chúng tôi cam kết mang đến dịch vụ chất lượng cao với giá cả hợp lý, sử dụng ohuj từng chính hãng và đội ngũ kỹ thuật viên đào tạo chuyên nghiệp</p>
+    </div>
+    <div>
+        <h2 id="dichvu" class="head2">Dịch vụ của chúng tôi</h2>
+        <div class="feature">
+            <div class="service">
+                <h3>Sửa chữa động cơ</h3>
+                <p>Chuẩn đoán và sửa chữa mội vấn đề về động cơ, hộp số</p>
+                <span class="child">🔧</span>
+            </div>
+            <div class="service">
+                <h3>Bảo dưỡng định kỳ</h3>
+                <p>Thay dầu, lọc gió, kiểm tra toàn bộ hệ thống xe</p>
+                <span class="child">🛠️</span>
+            </div>
+            <div class="service">
+                <h3>Sơn & Phục hồi</h3>
+                <p>Sơn xe, đánh bóng, phục hồi bề mặt chuyên nghiệp</p>
+                <span class="child">🎨</span>
+            </div>
+            <div class="service">
+                <h3>Thay thế phụ tùng</h3>
+                <p>Phụ tùng chính hãng, bảo hành dài hạn</p>
+                <span class="child">⚙️</span>
+            </div>
+            <div class="service">
+                <h3>Kiểm tra tổng quát</h3>
+                <p>Chuẩn đoán toàn diện với thiết bị hiện đại</p>
+                <span class="child">🔍</span>
+            </div>
+        </div>
+    </div>
+    <div class="bang">
+        <h2 id="gia" class="head2">Bảng giá dịch vụ</h2>
+        <div>
+            <table cellspacing="0" cellpadding="10" class="mainTable">
+                <tr>
+                    <th>Dịch vụ</th>
+                    <th>Loại xe</th>
+                    <th> Thời gian</th>
+                    <th>Giá tiền</th>
+                    <th>Bảo hành</th>
+                </tr>
+                <tr>
+                    <td>Thay dầu động cơ</td>
+                    <td>Xe 4-5 chỗ</td>
+                    <td>30 phút</td>
+                    <td class="price"><b>350.000đ</b></td>
+                    <td>3 tháng</td>
+                </tr>
+                <tr>
+                    <td>Bảo dưỡng định kỳ</td>
+                    <td>Xe 7 chỗ</td>
+                    <td>2 giờ</td>
+                    <td class="price"><b>1.200.000đ</b></td>
+                    <td>6 tháng</td>
+                </tr>
+                <tr>
+                    <td>Sửa chữa động cơ</td>
+                    <td>Xe 4-5 chỗ</td>
+                    <td>1-2 ngày</td>
+                    <td class="price"><b>Tuỳ tình trạng</b></td>
+                    <td>12 tháng</td>
+                </tr>
+                <tr>
+                    <td>Thay lốp xe (4 bánh)</td>
+                    <td>Xe 4-5 chỗ</td>
+                    <td>1 giờ</td>
+                    <td class="price"><b>2.800.000đ</b></td>
+                    <td>24 tháng</td>
+                </tr>
+                <tr>
+                    <td>Sơn toàn bộ xe</td>
+                    <td>Xe 4-5 chỗ</td>
+                    <td>3-5 ngày</td>
+                    <td class="price"><b>15.000.000đ</b></td>
+                    <td>24 tháng</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <div>
+        <h2 id="lienhe" class="head2">Đặt lịch hẹn</h2>
+        <div>
+            <form action="" method="post">
+                <div><input type="text" name="name" placeholder="Họ và tên"></div>
+                <div><input type="text" name="sdt" placeholder="Số điện thoại"></div>
+                <div><input type="text" name="carType" placeholder="Loại xe (VD: Honda City 2020)"></div>
+                <div><textarea name="want" id="" placeholder="Mô tả vấn đề cần sửa chữa"></textarea></div>
+            </form>
+        </div>
+        <button class="button_3"><b>Đặt lịch ngay</b></button>
+    </div>
+    <div class="foot">
+        <span >© 2026 AutoCare Garage - Chăm sóc xe chuyên nghiệp 
+            <a class="linkfoot" href="#dichvu">Dịch vụ</a> | 
+            <a class="linkfoot" href="#gia">Bảng giá</a> |
+            <a class="linkfoot" href="#lienhe">Liên hệ</a> |
+        </span>
+    </div>
+</body>
+</html>
